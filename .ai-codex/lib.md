@@ -1,5 +1,16 @@
-# Library Exports (generated 2026-04-27)
+# Library Exports (generated 2026-12-01)
 # fn=function, class=class. Type-only files omitted.
+
+## src
+core.ts
+  fn detectFramework
+  fn main
+helpers.ts
+  fn shouldSkipFile
+  fn walk
+  fn readFileSafe
+  fn pad
+  +1 more
 
 ## src/generators
 schema.ts
@@ -8,11 +19,3 @@ schema.ts
   fn parseWranglerBindings
   fn generateSchema
 lib.ts  fn generateLib
-
-## src
-helpers.ts
-  fn shouldSkipFile
-  fn walk
-  fn readFileSafe
-  fn pad
-  +1 more
